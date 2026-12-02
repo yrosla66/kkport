@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#060708">
+  <meta name="description" content="Разработка цифровых продуктов: интерфейс, логика, движение.">
+  <title>K / Digital craft</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body class="home loading">
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cinematic-intro" aria-hidden="true"><canvas id="intro-canvas"></canvas><div class="intro-readout"><span>BOOTING INTERFACE</span><b>00</b></div></div>
+  <main class="shell">
+    <header class="site-header">
+      <a class="mark" href="index.html" aria-label="Главная">K<span>/</span></a>
+      <nav aria-label="Основная навигация"><a href="about.html">Подход</a><a href="skills.html">Инструменты</a></nav>
+      <a class="header-link" href="https://t.me/kraybless" target="_blank" rel="noopener">Связаться <span>↗</span></a>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy hero-reveal">
+        <p class="overline"><i></i> Independent digital practice</p>
+        <h1><span>Проектирую</span><span><em>системы,</em></span><span>которые</span><span>чувствуются.</span></h1>
+        <p class="intro">Соединяю интерфейс, логику и движение в цифровой опыт, которому не нужно объяснять, как им пользоваться.</p>
+        <div class="hero-actions"><a class="primary-button" href="about.html">Мой подход <span>→</span></a><a class="quiet-link" href="skills.html">Изучить стек <span>↗</span></a></div>
+      </div>
+      <div class="core-stage" aria-label="Интерактивный объёмный объект из частиц">
+        <canvas id="core"></canvas>
+        <div class="object-label object-label--top"><i></i><span>3D / LIVE SYSTEM</span></div>
+        <div class="object-label object-label--bottom"><span>DRAG TO EXPLORE</span><b>001—K</b></div>
+      </div>
+    </section>
+
+    <section class="manifesto section-reveal">
+      <div class="section-tag">01 / ПРИНЦИП</div>
+      <div class="manifesto-copy"><h2>Смысл задаёт<br><em>направление</em> движению.</h2><p>Интерфейс должен работать как хорошая система: быстро реагировать, не перегружать и оставлять после себя ясность.</p></div>
+      <div class="manifesto-grid"><article><span>01</span><h3>Стратегия</h3><p>Вижу задачу до первой строки кода.</p></article><article><span>02</span><h3>Точность</h3><p>Собираю логику без случайных решений.</p></article><article><span>03</span><h3>Ритм</h3><p>Использую движение, чтобы направлять взгляд.</p></article></div>
+    </section>
+
+    <section class="closing section-reveal"><div class="closing-rail"></div><p class="overline"><i></i> Next signal</p><h2>Давайте соберём<br>что-то <em>сильное.</em></h2><a href="https://t.me/kraybless" target="_blank" rel="noopener">Открыть диалог <span>↗</span></a></section>
+    <footer class="page-footer page-footer--home"><span>DESIGNED FOR MOTION</span><a href="https://t.me/kraybless" target="_blank" rel="noopener">@kraybless <span>↗</span></a></footer>
+  </main>
+  <script src="cinematic.js"></script>
+  <script src="core.js"></script>
+</body>
+</html>
